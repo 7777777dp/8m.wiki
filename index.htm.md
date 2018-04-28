@@ -1,9 +1,3 @@
-<https://github.com/7777777dp/8m><echo "# 8m" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/7777777dp/8m.git
-git push -u origin master>
 <html><head><title>Dan-home</title><link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSArJMAakkBOPZSQceEH2LA353SXpCzp5Ak_RMaA5tSPSSTDM9g" rel="shortcut icon"></head>
 <body style="color: rgb(0, 0, 0); background-color: rgb(0, 0, 0);">
 
